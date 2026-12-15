@@ -14,8 +14,8 @@
 
 <br>
 
-[![Website](https://img.shields.io/badge/proxyhat.com-4F8BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://proxyhat.com?utm_source=github&utm_medium=readme&utm_campaign=org_profile)
-[![Docs](https://img.shields.io/badge/Docs-1F2937?style=for-the-badge&logo=readthedocs&logoColor=white)](https://proxyhat.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org_profile)
+[![Website](https://img.shields.io/badge/proxyhat.com-6352F5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://proxyhat.com?utm_source=github&utm_medium=readme&utm_campaign=org_profile)
+[![Docs](https://img.shields.io/badge/Docs-0A1633?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.proxyhat.com/?utm_source=github&utm_medium=readme&utm_campaign=org_profile)
 [![npm](https://img.shields.io/npm/v/proxyhat?style=for-the-badge&logo=npm&label=SDK&color=CB3837)](https://www.npmjs.com/package/proxyhat)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -220,8 +220,8 @@ const url = await proxy.connectionUrl({ country: "us" }); // rotating US residen
 
 <br>
 
-[**Get started**](https://proxyhat.com/register?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Pricing](https://proxyhat.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Docs](https://proxyhat.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Locations](https://proxyhat.com/locations?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [support@proxyhat.com](mailto:support@proxyhat.com)
+[**Get started**](https://proxyhat.com/register?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Pricing](https://proxyhat.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Docs](https://docs.proxyhat.com/?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [Locations](https://proxyhat.com/locations?utm_source=github&utm_medium=readme&utm_campaign=org_profile) &nbsp;·&nbsp; [support@proxyhat.com](mailto:support@proxyhat.com)
 
-<sub>Pay-as-you-go from $3.85/GB · crypto accepted · traffic never expires · 99.9% uptime SLA</sub>
+<sub>1 GB for $6.99, down to $1.99/GB at 1 TB · crypto accepted · traffic never expires</sub>
 
 </div>
