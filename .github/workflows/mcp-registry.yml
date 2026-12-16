@@ -1,0 +1,36 @@
+name: Publish hosted MCP server to the MCP Registry
+
+# Lists https://api.proxyhat.com/mcp in registry.modelcontextprotocol.io as
+# io.github.ProxyHatCom/proxyhat. Auth is GitHub OIDC (no secret): the
+# io.github.ProxyHatCom/* namespace is granted to workflows of this org.
+# Bump "version" in mcp/server.json for every change; the registry rejects
+# a version it already has.
+
+on:
+  push:
+    branches: [main]
+    paths: ['mcp/server.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mcp
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Validate
+        run: ./mcp-publisher validate server.json
+      - name: Publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish server.json
+      - name: Check the listing
+        run: curl -fsS "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ProxyHatCom/proxyhat" | head -c 2000
