@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ProxyHatCom/proxyhat",
   "title": "ProxyHat",
-  "description": "Residential, mobile and ISP proxies: sub-users, traffic, proxy URLs, locations and billing.",
+  "description": "Residential, mobile and ISP proxies: sub-users, traffic, proxy URLs, locations, payments and billing.",
   "repository": {
     "url": "https://github.com/ProxyHatCom/.github",
     "source": "github",
@@ -26,7 +26,7 @@
       ]
     }
   ],
-  "version": "1.0.1",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
