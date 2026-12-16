@@ -10,7 +10,23 @@
     "subfolder": "mcp"
   },
   "websiteUrl": "https://docs.proxyhat.com/mcp",
-  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://proxyhat.com/brand/favicon-hat.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://proxyhat.com/brand/icon-hat-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
