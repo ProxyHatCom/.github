@@ -23,7 +23,6 @@
       "upstreamPr": true,
       "status": "published",
       "url": "https://github.com/ProxyHatCom/crawlee-proxyhat",
-      "note": "built, CI green, pushed; awaiting Release to publish v0.1.0 to npm",
       "category": "Scraping & crawling"
     },
     {
@@ -36,7 +35,6 @@
       "upstreamPr": false,
       "status": "published",
       "url": "https://github.com/ProxyHatCom/crawl4ai-proxyhat",
-      "note": "built, pushed; awaiting v* tag to publish to PyPI",
       "category": "Scraping & crawling"
     },
     {
@@ -49,7 +47,6 @@
       "upstreamPr": true,
       "status": "published",
       "url": "https://github.com/ProxyHatCom/browser-use-proxyhat",
-      "note": "built, pushed; awaiting v* tag to publish to PyPI",
       "category": "AI agents & LLM"
     },
     {
@@ -62,7 +59,6 @@
       "upstreamPr": true,
       "status": "published",
       "url": "https://github.com/ProxyHatCom/langchain-proxyhat",
-      "note": "built, pushed; awaiting v* tag to publish to PyPI; registry PR is a follow-up",
       "category": "AI agents & LLM"
     },
     {
@@ -75,7 +71,6 @@
       "upstreamPr": false,
       "status": "published",
       "url": "https://github.com/ProxyHatCom/puppeteer-extra-plugin-proxyhat",
-      "note": "built, pushed; awaiting Release to publish to npm",
       "category": "Browser automation"
     },
     {
