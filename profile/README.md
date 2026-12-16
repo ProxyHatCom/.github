@@ -36,13 +36,13 @@ ProxyHat is residential-proxy infrastructure — plus the open-source **SDKs, to
 
 ## For AI agents — hosted MCP server
 
-Connect Claude, ChatGPT, Cursor, VS Code or Codex to **`https://api.proxyhat.com/mcp`** and the agent manages your ProxyHat account itself: balance and usage, sub-users and their traffic limits, ready proxy URLs for any country / city, ISP proxies, plans, checkout links and payment status. Sign-in is OAuth — you approve exactly what the agent may do; nothing to install.
+Connect Claude, ChatGPT, Cursor, VS Code or Codex to **`https://api.proxyhat.com/mcp`** and the agent manages your ProxyHat account itself: balance and usage, sub-users and their traffic limits, ready proxy URLs for any country / city, a one-call test of the exit IP and country, ISP proxies, plans, checkout links and payment status. Sign-in is OAuth — you approve exactly what the agent may do; nothing to install.
 
 ```bash
 claude mcp add --transport http proxyhat https://api.proxyhat.com/mcp
 ```
 
-18 tools, each with read-only / destructive hints and typed output · [docs](https://docs.proxyhat.com/mcp) · listed in the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ProxyHatCom/proxyhat) as `io.github.ProxyHatCom/proxyhat`.
+22 tools, each with read-only / destructive hints and typed output · [docs](https://docs.proxyhat.com/mcp) · listed in the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ProxyHatCom/proxyhat) as `io.github.ProxyHatCom/proxyhat`.
 
 <br>
 
