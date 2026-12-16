@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ProxyHatCom/proxyhat",
+  "title": "ProxyHat",
+  "description": "Residential, mobile and ISP proxies: sub-users, traffic, proxy URLs, locations and billing.",
+  "repository": {
+    "url": "https://github.com/ProxyHatCom/.github",
+    "source": "github",
+    "id": "1141025877",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://docs.proxyhat.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.proxyhat.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <ProxyHat API key>' for headless clients. Leave unset to sign in with OAuth (the client opens a ProxyHat consent page).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
