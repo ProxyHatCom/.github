@@ -10,7 +10,7 @@
 
 ### Residential proxies &amp; open-source tooling for web scraping and AI agents
 
-**50M+ residential IPs · 195+ countries · AI-filtered for clean traffic**
+**50M+ residential IPs · 150+ countries · AI-filtered for clean traffic**
 
 <br>
 
