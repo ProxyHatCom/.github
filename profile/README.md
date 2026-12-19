@@ -114,25 +114,16 @@ URL → clean Markdown. Auto-escalates HTTP → stealth browser (Patchright) via
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### [`socks5-bench`](https://github.com/ProxyHatCom/socks5-bench) — proxy benchmarking
+### [`proxyvet`](https://github.com/ProxyHatCom/proxyvet) — proxy checker CLI
 
-Latency (p50/p95), success rates, and IP-rotation metrics for any SOCKS5 proxy, from the command line.
+[![PyPI](https://img.shields.io/pypi/v/proxyvet?logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/proxyvet/)
 
-```bash
-pipx install git+https://github.com/ProxyHatCom/socks5-bench.git
-```
-
-</td>
-<td width="50%" valign="top">
-
-### [`ipvet`](https://github.com/ProxyHatCom/ipvet) — IP reputation
-
-Check proxy IP reputation before you burn requests: 12 DNSBLs, datacenter/residential classification, 0–100 scoring.
+One command to vet any HTTP/SOCKS proxy: liveness, exit IP and country, anonymity (transparent / anonymous / elite), ASN and IP type, DNSBL listings, latency and IP-rotation bench, optional Google/Cloudflare browser test, JSON output. Replaces `ipvet` and `socks5-bench`.
 
 ```bash
-pipx install git+https://github.com/ProxyHatCom/ipvet.git
+pipx install proxyvet
 ```
 
 </td>
